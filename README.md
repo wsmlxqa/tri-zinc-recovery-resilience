@@ -1,3 +1,7 @@
+# [R15 | Threshold experiment and independent simulation draws](R15/)
+
+Uses the [R14 base model](R14/). [Results](R15/threshold15.csv) and [exceedance curves](R15/threshold.pdf).
+
 # [R14 | Multi-pollutant recovery networks and capacity pooling](R14/)
 
 [Six policies and two preference models](R14/main3.csv) | [Distance estimates](R14/distance14.csv) | [Figures and reproduction](R14/README.md)
