@@ -1,3 +1,9 @@
+# [R11 多污染物回收网络 | Replication package](R11/README.md)
+
+[Data, scripts and figures](R11/) · [12 tables](R11/tables/)
+
+Earlier zinc-only study below.
+
 # TRI zinc recovery | replication files
 
 Python 3.9.7. Run from the repository root in a clean copy. Install with python -m pip install -r requirements.txt, then run python reproduce.py. This overwrites generated outputs. For a quick numerical check run python checks.py. No external requests are needed when the four annual CSVs are present.
