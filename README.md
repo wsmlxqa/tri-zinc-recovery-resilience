@@ -1,3 +1,7 @@
+# [R14 | Multi-pollutant recovery networks and capacity pooling](R14/)
+
+[Six policies and two preference models](R14/main3.csv) | [Distance estimates](R14/distance14.csv) | [Figures and reproduction](R14/README.md)
+
 # [R13 | Copper, lead and zinc compound recovery networks](R13/)
 
 The repository name reflects the original zinc-only study. R13 covers three compound groups. See [replication instructions](R13/README.md) and [paired results](R13/policy13.csv).
