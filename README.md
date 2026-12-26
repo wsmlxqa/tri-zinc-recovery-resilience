@@ -1,3 +1,7 @@
+# [R13 | Copper, lead and zinc compound recovery networks](R13/)
+
+The repository name reflects the original zinc-only study. R13 covers three compound groups. See [replication instructions](R13/README.md) and [paired results](R13/policy13.csv).
+
 # [R12 | Updated replication package and English figures](R12/)
 
 # [R11 多污染物回收网络 | Replication package](R11/README.md)
